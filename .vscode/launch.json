@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Next.js: dev server", "type": "node-terminal", "request": "launch", "command": "npm run dev" },
+    { "name": "MCP: kupi-curriculum-mcp (HTTP :3101)", "type": "node-terminal", "request": "launch", "command": "npm run mcp:curriculum -- --transport=http" },
+    { "name": "MCP: kupi-assessment-mcp (HTTP :3103)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/mcp-servers/kupi-assessment-mcp/server.py", "args": ["--transport=http"] },
+    { "name": "MCP: smoke test (all servers, stdio)", "type": "node-terminal", "request": "launch", "command": "npm run mcp:smoke" }
+  ]
+}

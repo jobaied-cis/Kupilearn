@@ -1,0 +1,50 @@
+# Local / on-device LLM runtimes for Kupi (privacy-preserving, offline classrooms).
+#   docker compose -f docker-compose.local-llm.yml up -d ollama
+#   OLLAMA_ENABLED=true npm run dev            # router uses src/lib/ai/providers/local-runtimes.ts
+# GPU services need the NVIDIA container toolkit. LM Studio, GPT4All, llama.cpp
+# and Apple MLX run natively (see scripts/local-llm/README.md).
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+
+  vllm:
+    image: vllm/vllm-openai:latest
+    profiles: ["gpu"]
+    command: ["--model", "Qwen/Qwen2.5-7B-Instruct", "--enable-prefix-caching", "--max-model-len", "8192"]
+    ports:
+      - "8000:8000"
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+
+  tgi:
+    image: ghcr.io/huggingface/text-generation-inference:latest
+    profiles: ["gpu"]
+    command: ["--model-id", "google/gemma-2-9b-it"]
+    environment:
+      - HF_TOKEN=${HF_TOKEN:-}
+    ports:
+      - "8085:80"
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+
+  tensorrt-llm:
+    image: nvcr.io/nvidia/tensorrt-llm/release:latest
+    profiles: ["gpu"]
+    command: ["trtllm-serve", "meta-llama/Llama-3.1-8B-Instruct", "--host", "0.0.0.0", "--port", "8001"]
+    ports:
+      - "8001:8001"
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+
+volumes:
+  ollama-models:

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { GatewayLLMClient } from "../ai/gateway-llm-client";
 import { MetaRoutingClient } from "../meta/meta-client";
 import {
   EngineException,
@@ -257,9 +258,11 @@ function mockDirectorDecision(prompt: string): unknown {
 }
 
 export function createLLMClient(): LLMClient {
-  // Meta API only.
+  // Default: Meta. LLM_PROVIDER=gateway routes through the multi-LLM gateway
+  // (src/lib/ai/providers: Claude, GPT, Gemini, DeepSeek, Kimi, Grok, Qwen, local runtimes).
   const provider = (process.env.LLM_PROVIDER ?? "meta").toLowerCase();
   if (provider === "mock") return new MockLLMClient();
   if (provider === "meta") return new MetaRoutingClient(process.env, fetch, new MockLLMClient());
+  if (provider === "gateway") return new GatewayLLMClient(new MockLLMClient());
   throw new EngineException("LLM_PROVIDER_UNKNOWN", "", `Unknown LLM_PROVIDER: ${provider}`);
 }

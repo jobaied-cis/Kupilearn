@@ -1,0 +1,22 @@
+{
+  "name": "Kupi (Next.js + Python MCP + data platform)",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": { "version": "3.12" },
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [3000, 3101, 3102, 3103, 3104, 3105, 5678, 7474, 8050],
+  "portsAttributes": {
+    "3000": { "label": "Kupi app (/docs, /analytics)", "onAutoForward": "openBrowser" },
+    "3101": { "label": "kupi-curriculum-mcp (Streamable HTTP)" },
+    "3102": { "label": "kupi-learning-session-mcp" },
+    "3103": { "label": "kupi-assessment-mcp" },
+    "3104": { "label": "kupi-student-progress-mcp" },
+    "3105": { "label": "kupi-interactive-learning-mcp" },
+    "5678": { "label": "n8n" },
+    "7474": { "label": "Neo4j browser" },
+    "8050": { "label": "Dash analytics" }
+  },
+  "postCreateCommand": "npm install && python -m venv .venv && .venv/bin/pip install -r mcp-servers/requirements.txt langgraph",
+  "customizations": { "vscode": { "extensions": ["dbaeumer.vscode-eslint", "bradlc.vscode-tailwindcss", "ms-python.python", "ms-playwright.playwright"] } }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "kupi-lesson-videos",
+  "private": true,
+  "description": "Programmatic educational videos for Kupi lessons (Remotion).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts LessonExplainer out/lesson.mp4 --props=./lesson.example.json"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  }
+}

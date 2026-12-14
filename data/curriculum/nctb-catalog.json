@@ -1,0 +1,2027 @@
+{
+  "generatedFrom": "src/lib/nctb/catalog.ts",
+  "classes": [
+    {
+      "classLevel": 6,
+      "subjects": [
+        {
+          "id": "c6-math",
+          "title": "Mathematics",
+          "titleBn": "গণিত",
+          "chapters": [
+            {
+              "id": "c6-math-number",
+              "title": "Numbers & Fractions",
+              "titleBn": "সংখ্যা ও ভগ্নাংশ",
+              "topics": [
+                {
+                  "id": "c6-math-factors",
+                  "title": "Factors, Multiples, LCM & HCF",
+                  "titleBn": "গুণনীয়ক, গুণিতক, ল.সা.গু ও গ.সা.গু",
+                  "objective": "Find factors and multiples; compute LCM and HCF of two numbers.",
+                  "keyTerms": [
+                    "factor",
+                    "multiple",
+                    "LCM",
+                    "HCF"
+                  ]
+                },
+                {
+                  "id": "c6-math-fractions",
+                  "title": "Fractions: Compare & Calculate",
+                  "titleBn": "ভগ্নাংশ: তুলনা ও হিসাব",
+                  "objective": "Compare, add and subtract fractions with unlike denominators.",
+                  "keyTerms": [
+                    "fraction",
+                    "denominator"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c6-math-algebra",
+              "title": "Algebra & Equations",
+              "titleBn": "বীজগণিত ও সমীকরণ",
+              "topics": [
+                {
+                  "id": "c6-math-algebraic",
+                  "title": "Algebraic Expressions",
+                  "titleBn": "বীজগণিতীয় রাশি",
+                  "objective": "Read, build and simplify algebraic expressions using variables.",
+                  "keyTerms": [
+                    "variable",
+                    "expression",
+                    "coefficient"
+                  ]
+                },
+                {
+                  "id": "c6-math-equations",
+                  "title": "Solving Simple Equations",
+                  "titleBn": "সরল সমীকরণের সমাধান",
+                  "objective": "Solve one-variable equations by balancing both sides, then verify.",
+                  "keyTerms": [
+                    "equation",
+                    "balance",
+                    "verify"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c6-math-geometry",
+              "title": "Geometry & Measurement",
+              "titleBn": "জ্যামিতি ও পরিমাপ",
+              "topics": [
+                {
+                  "id": "c6-math-angles",
+                  "title": "Lines, Angles & Triangles",
+                  "titleBn": "রেখা, কোণ ও ত্রিভুজ",
+                  "objective": "Identify angle types and angle sums in triangles.",
+                  "keyTerms": [
+                    "angle",
+                    "triangle"
+                  ]
+                },
+                {
+                  "id": "c6-math-area",
+                  "title": "Area & Perimeter",
+                  "titleBn": "ক্ষেত্রফল ও পরিসীমা",
+                  "objective": "Compute area and perimeter of rectangles, squares and triangles.",
+                  "keyTerms": [
+                    "area",
+                    "perimeter"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6-science",
+          "title": "Science",
+          "titleBn": "বিজ্ঞান",
+          "chapters": [
+            {
+              "id": "c6-sci-living",
+              "title": "Living World",
+              "titleBn": "জীবজগৎ",
+              "topics": [
+                {
+                  "id": "c6-sci-plants",
+                  "title": "Nutrition in Plants",
+                  "titleBn": "উদ্ভিদে পুষ্টি",
+                  "objective": "Explain how green plants make food by photosynthesis.",
+                  "keyTerms": [
+                    "photosynthesis",
+                    "chlorophyll",
+                    "stomata"
+                  ]
+                },
+                {
+                  "id": "c6-sci-animals",
+                  "title": "Nutrition in Animals",
+                  "titleBn": "প্রাণীতে পুষ্টি",
+                  "objective": "Describe digestion stages from ingestion to absorption.",
+                  "keyTerms": [
+                    "digestion",
+                    "absorption"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c6-sci-matter",
+              "title": "Matter, Force & Energy",
+              "titleBn": "পদার্থ, বল ও শক্তি",
+              "topics": [
+                {
+                  "id": "c6-sci-force",
+                  "title": "Force & Motion",
+                  "titleBn": "বল ও গতি",
+                  "objective": "Relate force, speed and simple motion in daily life.",
+                  "keyTerms": [
+                    "force",
+                    "speed",
+                    "motion"
+                  ]
+                },
+                {
+                  "id": "c6-sci-light",
+                  "title": "Light: Reflection",
+                  "titleBn": "আলো: প্রতিফলন",
+                  "objective": "State and apply the laws of reflection with ray diagrams.",
+                  "keyTerms": [
+                    "reflection",
+                    "ray",
+                    "mirror"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6-bangla",
+          "title": "Bangla",
+          "titleBn": "বাংলা",
+          "chapters": [
+            {
+              "id": "c6-bn-grammar",
+              "title": "Language & Grammar",
+              "titleBn": "ভাষা ও ব্যাকরণ",
+              "topics": [
+                {
+                  "id": "c6-bn-parts",
+                  "title": "Parts of Speech (পদ)",
+                  "titleBn": "পদ পরিচিতি",
+                  "objective": "Identify noun, pronoun, adjective, verb and adverb in sentences.",
+                  "keyTerms": [
+                    "পদ",
+                    "বিশেষ্য",
+                    "ক্রিয়া"
+                  ]
+                },
+                {
+                  "id": "c6-bn-sandhi",
+                  "title": "Sandhi (সন্ধি)",
+                  "titleBn": "সন্ধি",
+                  "objective": "Join and split common Bangla sandhi forms correctly.",
+                  "keyTerms": [
+                    "সন্ধি"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c6-bn-lit",
+              "title": "Literature",
+              "titleBn": "সাহিত্য",
+              "topics": [
+                {
+                  "id": "c6-bn-poem",
+                  "title": "Reading a Poem: Main Idea",
+                  "titleBn": "কবিতার মূলভাব",
+                  "objective": "Find the central idea and imagery of a poem.",
+                  "keyTerms": [
+                    "মূলভাব",
+                    "রূপক"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6-english",
+          "title": "English",
+          "titleBn": "ইংরেজি",
+          "chapters": [
+            {
+              "id": "c6-en-grammar",
+              "title": "English Grammar",
+              "titleBn": "English Grammar",
+              "topics": [
+                {
+                  "id": "c6-en-tense",
+                  "title": "Present & Past Tense",
+                  "titleBn": "Present & Past Tense",
+                  "objective": "Use present and past tense forms correctly in context.",
+                  "keyTerms": [
+                    "tense",
+                    "verb"
+                  ]
+                },
+                {
+                  "id": "c6-en-speech",
+                  "title": "Parts of Speech",
+                  "titleBn": "Parts of Speech",
+                  "objective": "Identify nouns, verbs, adjectives and adverbs in sentences.",
+                  "keyTerms": [
+                    "noun",
+                    "verb",
+                    "adverb"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c6-en-reading",
+              "title": "Reading & Vocabulary",
+              "titleBn": "Reading & Vocabulary",
+              "topics": [
+                {
+                  "id": "c6-en-comp",
+                  "title": "Reading Comprehension",
+                  "titleBn": "Reading Comprehension",
+                  "objective": "Answer who/what/why questions from a short passage.",
+                  "keyTerms": [
+                    "comprehension",
+                    "passage"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6-bgs",
+          "title": "Bangladesh & Global Studies",
+          "titleBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+          "chapters": [
+            {
+              "id": "c6-bgs-history",
+              "title": "History of Bangladesh",
+              "titleBn": "বাংলাদেশের ইতিহাস",
+              "topics": [
+                {
+                  "id": "c6-bgs-language",
+                  "title": "Language Movement 1952",
+                  "titleBn": "ভাষা আন্দোলন ১৯৫২",
+                  "objective": "Sequence the key events of the 1952 Language Movement.",
+                  "keyTerms": [
+                    "1952",
+                    "Ekushey"
+                  ]
+                },
+                {
+                  "id": "c6-bgs-liberation",
+                  "title": "Liberation War: Key Events",
+                  "titleBn": "মুক্তিযুদ্ধ: মূল ঘটনা",
+                  "objective": "Outline major events of the 1971 Liberation War.",
+                  "keyTerms": [
+                    "1971",
+                    "independence"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c6-bgs-geo",
+              "title": "Geography & Environment",
+              "titleBn": "ভূগোল ও পরিবেশ",
+              "topics": [
+                {
+                  "id": "c6-bgs-rivers",
+                  "title": "Rivers of Bangladesh",
+                  "titleBn": "বাংলাদেশের নদ-নদী",
+                  "objective": "Locate major rivers and explain their importance.",
+                  "keyTerms": [
+                    "river",
+                    "delta"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6-ict",
+          "title": "ICT",
+          "titleBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "chapters": [
+            {
+              "id": "c6-ict-basics",
+              "title": "Computer & Internet",
+              "titleBn": "কম্পিউটার ও ইন্টারনেট",
+              "topics": [
+                {
+                  "id": "c6-ict-parts",
+                  "title": "Parts of a Computer",
+                  "titleBn": "কম্পিউটারের অংশ",
+                  "objective": "Name input, processing, output and storage devices.",
+                  "keyTerms": [
+                    "CPU",
+                    "input",
+                    "output"
+                  ]
+                },
+                {
+                  "id": "c6-ict-safety",
+                  "title": "Staying Safe Online",
+                  "titleBn": "অনলাইনে নিরাপত্তা",
+                  "objective": "Apply passwords, privacy and safe-browsing habits.",
+                  "keyTerms": [
+                    "password",
+                    "privacy"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c6-ict-prog",
+              "title": "Intro to Programming",
+              "titleBn": "প্রোগ্রামিংয়ের হাতেখড়ি",
+              "topics": [
+                {
+                  "id": "c6-ict-algo",
+                  "title": "Algorithms & Flowcharts",
+                  "titleBn": "অ্যালগরিদম ও ফ্লোচার্ট",
+                  "objective": "Write a step-by-step algorithm and draw its flowchart.",
+                  "keyTerms": [
+                    "algorithm",
+                    "flowchart"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classLevel": 7,
+      "subjects": [
+        {
+          "id": "c7-math",
+          "title": "Mathematics",
+          "titleBn": "গণিত",
+          "chapters": [
+            {
+              "id": "c7-math-number",
+              "title": "Numbers & Fractions",
+              "titleBn": "সংখ্যা ও ভগ্নাংশ",
+              "topics": [
+                {
+                  "id": "c7-math-factors",
+                  "title": "Factors, Multiples, LCM & HCF",
+                  "titleBn": "গুণনীয়ক, গুণিতক, ল.সা.গু ও গ.সা.গু",
+                  "objective": "Find factors and multiples; compute LCM and HCF of two numbers.",
+                  "keyTerms": [
+                    "factor",
+                    "multiple",
+                    "LCM",
+                    "HCF"
+                  ]
+                },
+                {
+                  "id": "c7-math-fractions",
+                  "title": "Fractions: Compare & Calculate",
+                  "titleBn": "ভগ্নাংশ: তুলনা ও হিসাব",
+                  "objective": "Compare, add and subtract fractions with unlike denominators.",
+                  "keyTerms": [
+                    "fraction",
+                    "denominator"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c7-math-algebra",
+              "title": "Algebra & Equations",
+              "titleBn": "বীজগণিত ও সমীকরণ",
+              "topics": [
+                {
+                  "id": "c7-math-algebraic",
+                  "title": "Algebraic Expressions",
+                  "titleBn": "বীজগণিতীয় রাশি",
+                  "objective": "Read, build and simplify algebraic expressions using variables.",
+                  "keyTerms": [
+                    "variable",
+                    "expression",
+                    "coefficient"
+                  ]
+                },
+                {
+                  "id": "c7-math-equations",
+                  "title": "Solving Simple Equations",
+                  "titleBn": "সরল সমীকরণের সমাধান",
+                  "objective": "Solve one-variable equations by balancing both sides, then verify.",
+                  "keyTerms": [
+                    "equation",
+                    "balance",
+                    "verify"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c7-math-geometry",
+              "title": "Geometry & Measurement",
+              "titleBn": "জ্যামিতি ও পরিমাপ",
+              "topics": [
+                {
+                  "id": "c7-math-angles",
+                  "title": "Lines, Angles & Triangles",
+                  "titleBn": "রেখা, কোণ ও ত্রিভুজ",
+                  "objective": "Identify angle types and angle sums in triangles.",
+                  "keyTerms": [
+                    "angle",
+                    "triangle"
+                  ]
+                },
+                {
+                  "id": "c7-math-area",
+                  "title": "Area & Perimeter",
+                  "titleBn": "ক্ষেত্রফল ও পরিসীমা",
+                  "objective": "Compute area and perimeter of rectangles, squares and triangles.",
+                  "keyTerms": [
+                    "area",
+                    "perimeter"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7-science",
+          "title": "Science",
+          "titleBn": "বিজ্ঞান",
+          "chapters": [
+            {
+              "id": "c7-sci-living",
+              "title": "Living World",
+              "titleBn": "জীবজগৎ",
+              "topics": [
+                {
+                  "id": "c7-sci-plants",
+                  "title": "Nutrition in Plants",
+                  "titleBn": "উদ্ভিদে পুষ্টি",
+                  "objective": "Explain how green plants make food by photosynthesis.",
+                  "keyTerms": [
+                    "photosynthesis",
+                    "chlorophyll",
+                    "stomata"
+                  ]
+                },
+                {
+                  "id": "c7-sci-animals",
+                  "title": "Nutrition in Animals",
+                  "titleBn": "প্রাণীতে পুষ্টি",
+                  "objective": "Describe digestion stages from ingestion to absorption.",
+                  "keyTerms": [
+                    "digestion",
+                    "absorption"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c7-sci-matter",
+              "title": "Matter, Force & Energy",
+              "titleBn": "পদার্থ, বল ও শক্তি",
+              "topics": [
+                {
+                  "id": "c7-sci-force",
+                  "title": "Force & Motion",
+                  "titleBn": "বল ও গতি",
+                  "objective": "Relate force, speed and simple motion in daily life.",
+                  "keyTerms": [
+                    "force",
+                    "speed",
+                    "motion"
+                  ]
+                },
+                {
+                  "id": "c7-sci-light",
+                  "title": "Light: Reflection",
+                  "titleBn": "আলো: প্রতিফলন",
+                  "objective": "State and apply the laws of reflection with ray diagrams.",
+                  "keyTerms": [
+                    "reflection",
+                    "ray",
+                    "mirror"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7-bangla",
+          "title": "Bangla",
+          "titleBn": "বাংলা",
+          "chapters": [
+            {
+              "id": "c7-bn-grammar",
+              "title": "Language & Grammar",
+              "titleBn": "ভাষা ও ব্যাকরণ",
+              "topics": [
+                {
+                  "id": "c7-bn-parts",
+                  "title": "Parts of Speech (পদ)",
+                  "titleBn": "পদ পরিচিতি",
+                  "objective": "Identify noun, pronoun, adjective, verb and adverb in sentences.",
+                  "keyTerms": [
+                    "পদ",
+                    "বিশেষ্য",
+                    "ক্রিয়া"
+                  ]
+                },
+                {
+                  "id": "c7-bn-sandhi",
+                  "title": "Sandhi (সন্ধি)",
+                  "titleBn": "সন্ধি",
+                  "objective": "Join and split common Bangla sandhi forms correctly.",
+                  "keyTerms": [
+                    "সন্ধি"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c7-bn-lit",
+              "title": "Literature",
+              "titleBn": "সাহিত্য",
+              "topics": [
+                {
+                  "id": "c7-bn-poem",
+                  "title": "Reading a Poem: Main Idea",
+                  "titleBn": "কবিতার মূলভাব",
+                  "objective": "Find the central idea and imagery of a poem.",
+                  "keyTerms": [
+                    "মূলভাব",
+                    "রূপক"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7-english",
+          "title": "English",
+          "titleBn": "ইংরেজি",
+          "chapters": [
+            {
+              "id": "c7-en-grammar",
+              "title": "English Grammar",
+              "titleBn": "English Grammar",
+              "topics": [
+                {
+                  "id": "c7-en-tense",
+                  "title": "Present & Past Tense",
+                  "titleBn": "Present & Past Tense",
+                  "objective": "Use present and past tense forms correctly in context.",
+                  "keyTerms": [
+                    "tense",
+                    "verb"
+                  ]
+                },
+                {
+                  "id": "c7-en-speech",
+                  "title": "Parts of Speech",
+                  "titleBn": "Parts of Speech",
+                  "objective": "Identify nouns, verbs, adjectives and adverbs in sentences.",
+                  "keyTerms": [
+                    "noun",
+                    "verb",
+                    "adverb"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c7-en-reading",
+              "title": "Reading & Vocabulary",
+              "titleBn": "Reading & Vocabulary",
+              "topics": [
+                {
+                  "id": "c7-en-comp",
+                  "title": "Reading Comprehension",
+                  "titleBn": "Reading Comprehension",
+                  "objective": "Answer who/what/why questions from a short passage.",
+                  "keyTerms": [
+                    "comprehension",
+                    "passage"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7-bgs",
+          "title": "Bangladesh & Global Studies",
+          "titleBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+          "chapters": [
+            {
+              "id": "c7-bgs-history",
+              "title": "History of Bangladesh",
+              "titleBn": "বাংলাদেশের ইতিহাস",
+              "topics": [
+                {
+                  "id": "c7-bgs-language",
+                  "title": "Language Movement 1952",
+                  "titleBn": "ভাষা আন্দোলন ১৯৫২",
+                  "objective": "Sequence the key events of the 1952 Language Movement.",
+                  "keyTerms": [
+                    "1952",
+                    "Ekushey"
+                  ]
+                },
+                {
+                  "id": "c7-bgs-liberation",
+                  "title": "Liberation War: Key Events",
+                  "titleBn": "মুক্তিযুদ্ধ: মূল ঘটনা",
+                  "objective": "Outline major events of the 1971 Liberation War.",
+                  "keyTerms": [
+                    "1971",
+                    "independence"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c7-bgs-geo",
+              "title": "Geography & Environment",
+              "titleBn": "ভূগোল ও পরিবেশ",
+              "topics": [
+                {
+                  "id": "c7-bgs-rivers",
+                  "title": "Rivers of Bangladesh",
+                  "titleBn": "বাংলাদেশের নদ-নদী",
+                  "objective": "Locate major rivers and explain their importance.",
+                  "keyTerms": [
+                    "river",
+                    "delta"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7-ict",
+          "title": "ICT",
+          "titleBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "chapters": [
+            {
+              "id": "c7-ict-basics",
+              "title": "Computer & Internet",
+              "titleBn": "কম্পিউটার ও ইন্টারনেট",
+              "topics": [
+                {
+                  "id": "c7-ict-parts",
+                  "title": "Parts of a Computer",
+                  "titleBn": "কম্পিউটারের অংশ",
+                  "objective": "Name input, processing, output and storage devices.",
+                  "keyTerms": [
+                    "CPU",
+                    "input",
+                    "output"
+                  ]
+                },
+                {
+                  "id": "c7-ict-safety",
+                  "title": "Staying Safe Online",
+                  "titleBn": "অনলাইনে নিরাপত্তা",
+                  "objective": "Apply passwords, privacy and safe-browsing habits.",
+                  "keyTerms": [
+                    "password",
+                    "privacy"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c7-ict-prog",
+              "title": "Intro to Programming",
+              "titleBn": "প্রোগ্রামিংয়ের হাতেখড়ি",
+              "topics": [
+                {
+                  "id": "c7-ict-algo",
+                  "title": "Algorithms & Flowcharts",
+                  "titleBn": "অ্যালগরিদম ও ফ্লোচার্ট",
+                  "objective": "Write a step-by-step algorithm and draw its flowchart.",
+                  "keyTerms": [
+                    "algorithm",
+                    "flowchart"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classLevel": 8,
+      "subjects": [
+        {
+          "id": "c8-math",
+          "title": "Mathematics",
+          "titleBn": "গণিত",
+          "chapters": [
+            {
+              "id": "c8-math-number",
+              "title": "Numbers & Fractions",
+              "titleBn": "সংখ্যা ও ভগ্নাংশ",
+              "topics": [
+                {
+                  "id": "c8-math-factors",
+                  "title": "Factors, Multiples, LCM & HCF",
+                  "titleBn": "গুণনীয়ক, গুণিতক, ল.সা.গু ও গ.সা.গু",
+                  "objective": "Find factors and multiples; compute LCM and HCF of two numbers.",
+                  "keyTerms": [
+                    "factor",
+                    "multiple",
+                    "LCM",
+                    "HCF"
+                  ]
+                },
+                {
+                  "id": "c8-math-fractions",
+                  "title": "Fractions: Compare & Calculate",
+                  "titleBn": "ভগ্নাংশ: তুলনা ও হিসাব",
+                  "objective": "Compare, add and subtract fractions with unlike denominators.",
+                  "keyTerms": [
+                    "fraction",
+                    "denominator"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c8-math-algebra",
+              "title": "Algebra & Equations",
+              "titleBn": "বীজগণিত ও সমীকরণ",
+              "topics": [
+                {
+                  "id": "c8-math-algebraic",
+                  "title": "Algebraic Expressions",
+                  "titleBn": "বীজগণিতীয় রাশি",
+                  "objective": "Read, build and simplify algebraic expressions using variables.",
+                  "keyTerms": [
+                    "variable",
+                    "expression",
+                    "coefficient"
+                  ]
+                },
+                {
+                  "id": "c8-math-equations",
+                  "title": "Solving Simple Equations",
+                  "titleBn": "সরল সমীকরণের সমাধান",
+                  "objective": "Solve one-variable equations by balancing both sides, then verify.",
+                  "keyTerms": [
+                    "equation",
+                    "balance",
+                    "verify"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c8-math-geometry",
+              "title": "Geometry & Measurement",
+              "titleBn": "জ্যামিতি ও পরিমাপ",
+              "topics": [
+                {
+                  "id": "c8-math-angles",
+                  "title": "Lines, Angles & Triangles",
+                  "titleBn": "রেখা, কোণ ও ত্রিভুজ",
+                  "objective": "Identify angle types and angle sums in triangles.",
+                  "keyTerms": [
+                    "angle",
+                    "triangle"
+                  ]
+                },
+                {
+                  "id": "c8-math-area",
+                  "title": "Area & Perimeter",
+                  "titleBn": "ক্ষেত্রফল ও পরিসীমা",
+                  "objective": "Compute area and perimeter of rectangles, squares and triangles.",
+                  "keyTerms": [
+                    "area",
+                    "perimeter"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c8-science",
+          "title": "Science",
+          "titleBn": "বিজ্ঞান",
+          "chapters": [
+            {
+              "id": "c8-sci-living",
+              "title": "Living World",
+              "titleBn": "জীবজগৎ",
+              "topics": [
+                {
+                  "id": "c8-sci-plants",
+                  "title": "Nutrition in Plants",
+                  "titleBn": "উদ্ভিদে পুষ্টি",
+                  "objective": "Explain how green plants make food by photosynthesis.",
+                  "keyTerms": [
+                    "photosynthesis",
+                    "chlorophyll",
+                    "stomata"
+                  ]
+                },
+                {
+                  "id": "c8-sci-animals",
+                  "title": "Nutrition in Animals",
+                  "titleBn": "প্রাণীতে পুষ্টি",
+                  "objective": "Describe digestion stages from ingestion to absorption.",
+                  "keyTerms": [
+                    "digestion",
+                    "absorption"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c8-sci-matter",
+              "title": "Matter, Force & Energy",
+              "titleBn": "পদার্থ, বল ও শক্তি",
+              "topics": [
+                {
+                  "id": "c8-sci-force",
+                  "title": "Force & Motion",
+                  "titleBn": "বল ও গতি",
+                  "objective": "Relate force, speed and simple motion in daily life.",
+                  "keyTerms": [
+                    "force",
+                    "speed",
+                    "motion"
+                  ]
+                },
+                {
+                  "id": "c8-sci-light",
+                  "title": "Light: Reflection",
+                  "titleBn": "আলো: প্রতিফলন",
+                  "objective": "State and apply the laws of reflection with ray diagrams.",
+                  "keyTerms": [
+                    "reflection",
+                    "ray",
+                    "mirror"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c8-bangla",
+          "title": "Bangla",
+          "titleBn": "বাংলা",
+          "chapters": [
+            {
+              "id": "c8-bn-grammar",
+              "title": "Language & Grammar",
+              "titleBn": "ভাষা ও ব্যাকরণ",
+              "topics": [
+                {
+                  "id": "c8-bn-parts",
+                  "title": "Parts of Speech (পদ)",
+                  "titleBn": "পদ পরিচিতি",
+                  "objective": "Identify noun, pronoun, adjective, verb and adverb in sentences.",
+                  "keyTerms": [
+                    "পদ",
+                    "বিশেষ্য",
+                    "ক্রিয়া"
+                  ]
+                },
+                {
+                  "id": "c8-bn-sandhi",
+                  "title": "Sandhi (সন্ধি)",
+                  "titleBn": "সন্ধি",
+                  "objective": "Join and split common Bangla sandhi forms correctly.",
+                  "keyTerms": [
+                    "সন্ধি"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c8-bn-lit",
+              "title": "Literature",
+              "titleBn": "সাহিত্য",
+              "topics": [
+                {
+                  "id": "c8-bn-poem",
+                  "title": "Reading a Poem: Main Idea",
+                  "titleBn": "কবিতার মূলভাব",
+                  "objective": "Find the central idea and imagery of a poem.",
+                  "keyTerms": [
+                    "মূলভাব",
+                    "রূপক"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c8-english",
+          "title": "English",
+          "titleBn": "ইংরেজি",
+          "chapters": [
+            {
+              "id": "c8-en-grammar",
+              "title": "English Grammar",
+              "titleBn": "English Grammar",
+              "topics": [
+                {
+                  "id": "c8-en-tense",
+                  "title": "Present & Past Tense",
+                  "titleBn": "Present & Past Tense",
+                  "objective": "Use present and past tense forms correctly in context.",
+                  "keyTerms": [
+                    "tense",
+                    "verb"
+                  ]
+                },
+                {
+                  "id": "c8-en-speech",
+                  "title": "Parts of Speech",
+                  "titleBn": "Parts of Speech",
+                  "objective": "Identify nouns, verbs, adjectives and adverbs in sentences.",
+                  "keyTerms": [
+                    "noun",
+                    "verb",
+                    "adverb"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c8-en-reading",
+              "title": "Reading & Vocabulary",
+              "titleBn": "Reading & Vocabulary",
+              "topics": [
+                {
+                  "id": "c8-en-comp",
+                  "title": "Reading Comprehension",
+                  "titleBn": "Reading Comprehension",
+                  "objective": "Answer who/what/why questions from a short passage.",
+                  "keyTerms": [
+                    "comprehension",
+                    "passage"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c8-bgs",
+          "title": "Bangladesh & Global Studies",
+          "titleBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+          "chapters": [
+            {
+              "id": "c8-bgs-history",
+              "title": "History of Bangladesh",
+              "titleBn": "বাংলাদেশের ইতিহাস",
+              "topics": [
+                {
+                  "id": "c8-bgs-language",
+                  "title": "Language Movement 1952",
+                  "titleBn": "ভাষা আন্দোলন ১৯৫২",
+                  "objective": "Sequence the key events of the 1952 Language Movement.",
+                  "keyTerms": [
+                    "1952",
+                    "Ekushey"
+                  ]
+                },
+                {
+                  "id": "c8-bgs-liberation",
+                  "title": "Liberation War: Key Events",
+                  "titleBn": "মুক্তিযুদ্ধ: মূল ঘটনা",
+                  "objective": "Outline major events of the 1971 Liberation War.",
+                  "keyTerms": [
+                    "1971",
+                    "independence"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c8-bgs-geo",
+              "title": "Geography & Environment",
+              "titleBn": "ভূগোল ও পরিবেশ",
+              "topics": [
+                {
+                  "id": "c8-bgs-rivers",
+                  "title": "Rivers of Bangladesh",
+                  "titleBn": "বাংলাদেশের নদ-নদী",
+                  "objective": "Locate major rivers and explain their importance.",
+                  "keyTerms": [
+                    "river",
+                    "delta"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c8-ict",
+          "title": "ICT",
+          "titleBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "chapters": [
+            {
+              "id": "c8-ict-basics",
+              "title": "Computer & Internet",
+              "titleBn": "কম্পিউটার ও ইন্টারনেট",
+              "topics": [
+                {
+                  "id": "c8-ict-parts",
+                  "title": "Parts of a Computer",
+                  "titleBn": "কম্পিউটারের অংশ",
+                  "objective": "Name input, processing, output and storage devices.",
+                  "keyTerms": [
+                    "CPU",
+                    "input",
+                    "output"
+                  ]
+                },
+                {
+                  "id": "c8-ict-safety",
+                  "title": "Staying Safe Online",
+                  "titleBn": "অনলাইনে নিরাপত্তা",
+                  "objective": "Apply passwords, privacy and safe-browsing habits.",
+                  "keyTerms": [
+                    "password",
+                    "privacy"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c8-ict-prog",
+              "title": "Intro to Programming",
+              "titleBn": "প্রোগ্রামিংয়ের হাতেখড়ি",
+              "topics": [
+                {
+                  "id": "c8-ict-algo",
+                  "title": "Algorithms & Flowcharts",
+                  "titleBn": "অ্যালগরিদম ও ফ্লোচার্ট",
+                  "objective": "Write a step-by-step algorithm and draw its flowchart.",
+                  "keyTerms": [
+                    "algorithm",
+                    "flowchart"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classLevel": 9,
+      "subjects": [
+        {
+          "id": "c9-math",
+          "title": "Mathematics",
+          "titleBn": "গণিত",
+          "chapters": [
+            {
+              "id": "c9-math-number",
+              "title": "Numbers & Fractions",
+              "titleBn": "সংখ্যা ও ভগ্নাংশ",
+              "topics": [
+                {
+                  "id": "c9-math-factors",
+                  "title": "Factors, Multiples, LCM & HCF",
+                  "titleBn": "গুণনীয়ক, গুণিতক, ল.সা.গু ও গ.সা.গু",
+                  "objective": "Find factors and multiples; compute LCM and HCF of two numbers.",
+                  "keyTerms": [
+                    "factor",
+                    "multiple",
+                    "LCM",
+                    "HCF"
+                  ]
+                },
+                {
+                  "id": "c9-math-fractions",
+                  "title": "Fractions: Compare & Calculate",
+                  "titleBn": "ভগ্নাংশ: তুলনা ও হিসাব",
+                  "objective": "Compare, add and subtract fractions with unlike denominators.",
+                  "keyTerms": [
+                    "fraction",
+                    "denominator"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c9-math-algebra",
+              "title": "Algebra & Equations",
+              "titleBn": "বীজগণিত ও সমীকরণ",
+              "topics": [
+                {
+                  "id": "c9-math-algebraic",
+                  "title": "Algebraic Expressions",
+                  "titleBn": "বীজগণিতীয় রাশি",
+                  "objective": "Read, build and simplify algebraic expressions using variables.",
+                  "keyTerms": [
+                    "variable",
+                    "expression",
+                    "coefficient"
+                  ]
+                },
+                {
+                  "id": "c9-math-equations",
+                  "title": "Solving Simple Equations",
+                  "titleBn": "সরল সমীকরণের সমাধান",
+                  "objective": "Solve one-variable equations by balancing both sides, then verify.",
+                  "keyTerms": [
+                    "equation",
+                    "balance",
+                    "verify"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c9-math-geometry",
+              "title": "Geometry & Measurement",
+              "titleBn": "জ্যামিতি ও পরিমাপ",
+              "topics": [
+                {
+                  "id": "c9-math-angles",
+                  "title": "Lines, Angles & Triangles",
+                  "titleBn": "রেখা, কোণ ও ত্রিভুজ",
+                  "objective": "Identify angle types and angle sums in triangles.",
+                  "keyTerms": [
+                    "angle",
+                    "triangle"
+                  ]
+                },
+                {
+                  "id": "c9-math-area",
+                  "title": "Area & Perimeter",
+                  "titleBn": "ক্ষেত্রফল ও পরিসীমা",
+                  "objective": "Compute area and perimeter of rectangles, squares and triangles.",
+                  "keyTerms": [
+                    "area",
+                    "perimeter"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c9-science",
+          "title": "Science",
+          "titleBn": "বিজ্ঞান",
+          "chapters": [
+            {
+              "id": "c9-sci-living",
+              "title": "Living World",
+              "titleBn": "জীবজগৎ",
+              "topics": [
+                {
+                  "id": "c9-sci-plants",
+                  "title": "Nutrition in Plants",
+                  "titleBn": "উদ্ভিদে পুষ্টি",
+                  "objective": "Explain how green plants make food by photosynthesis.",
+                  "keyTerms": [
+                    "photosynthesis",
+                    "chlorophyll",
+                    "stomata"
+                  ]
+                },
+                {
+                  "id": "c9-sci-animals",
+                  "title": "Nutrition in Animals",
+                  "titleBn": "প্রাণীতে পুষ্টি",
+                  "objective": "Describe digestion stages from ingestion to absorption.",
+                  "keyTerms": [
+                    "digestion",
+                    "absorption"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c9-sci-matter",
+              "title": "Matter, Force & Energy",
+              "titleBn": "পদার্থ, বল ও শক্তি",
+              "topics": [
+                {
+                  "id": "c9-sci-force",
+                  "title": "Force & Motion",
+                  "titleBn": "বল ও গতি",
+                  "objective": "Relate force, speed and simple motion in daily life.",
+                  "keyTerms": [
+                    "force",
+                    "speed",
+                    "motion"
+                  ]
+                },
+                {
+                  "id": "c9-sci-light",
+                  "title": "Light: Reflection",
+                  "titleBn": "আলো: প্রতিফলন",
+                  "objective": "State and apply the laws of reflection with ray diagrams.",
+                  "keyTerms": [
+                    "reflection",
+                    "ray",
+                    "mirror"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c9-bangla",
+          "title": "Bangla",
+          "titleBn": "বাংলা",
+          "chapters": [
+            {
+              "id": "c9-bn-grammar",
+              "title": "Language & Grammar",
+              "titleBn": "ভাষা ও ব্যাকরণ",
+              "topics": [
+                {
+                  "id": "c9-bn-parts",
+                  "title": "Parts of Speech (পদ)",
+                  "titleBn": "পদ পরিচিতি",
+                  "objective": "Identify noun, pronoun, adjective, verb and adverb in sentences.",
+                  "keyTerms": [
+                    "পদ",
+                    "বিশেষ্য",
+                    "ক্রিয়া"
+                  ]
+                },
+                {
+                  "id": "c9-bn-sandhi",
+                  "title": "Sandhi (সন্ধি)",
+                  "titleBn": "সন্ধি",
+                  "objective": "Join and split common Bangla sandhi forms correctly.",
+                  "keyTerms": [
+                    "সন্ধি"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c9-bn-lit",
+              "title": "Literature",
+              "titleBn": "সাহিত্য",
+              "topics": [
+                {
+                  "id": "c9-bn-poem",
+                  "title": "Reading a Poem: Main Idea",
+                  "titleBn": "কবিতার মূলভাব",
+                  "objective": "Find the central idea and imagery of a poem.",
+                  "keyTerms": [
+                    "মূলভাব",
+                    "রূপক"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c9-english",
+          "title": "English",
+          "titleBn": "ইংরেজি",
+          "chapters": [
+            {
+              "id": "c9-en-grammar",
+              "title": "English Grammar",
+              "titleBn": "English Grammar",
+              "topics": [
+                {
+                  "id": "c9-en-tense",
+                  "title": "Present & Past Tense",
+                  "titleBn": "Present & Past Tense",
+                  "objective": "Use present and past tense forms correctly in context.",
+                  "keyTerms": [
+                    "tense",
+                    "verb"
+                  ]
+                },
+                {
+                  "id": "c9-en-speech",
+                  "title": "Parts of Speech",
+                  "titleBn": "Parts of Speech",
+                  "objective": "Identify nouns, verbs, adjectives and adverbs in sentences.",
+                  "keyTerms": [
+                    "noun",
+                    "verb",
+                    "adverb"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c9-en-reading",
+              "title": "Reading & Vocabulary",
+              "titleBn": "Reading & Vocabulary",
+              "topics": [
+                {
+                  "id": "c9-en-comp",
+                  "title": "Reading Comprehension",
+                  "titleBn": "Reading Comprehension",
+                  "objective": "Answer who/what/why questions from a short passage.",
+                  "keyTerms": [
+                    "comprehension",
+                    "passage"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c9-bgs",
+          "title": "Bangladesh & Global Studies",
+          "titleBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+          "chapters": [
+            {
+              "id": "c9-bgs-history",
+              "title": "History of Bangladesh",
+              "titleBn": "বাংলাদেশের ইতিহাস",
+              "topics": [
+                {
+                  "id": "c9-bgs-language",
+                  "title": "Language Movement 1952",
+                  "titleBn": "ভাষা আন্দোলন ১৯৫২",
+                  "objective": "Sequence the key events of the 1952 Language Movement.",
+                  "keyTerms": [
+                    "1952",
+                    "Ekushey"
+                  ]
+                },
+                {
+                  "id": "c9-bgs-liberation",
+                  "title": "Liberation War: Key Events",
+                  "titleBn": "মুক্তিযুদ্ধ: মূল ঘটনা",
+                  "objective": "Outline major events of the 1971 Liberation War.",
+                  "keyTerms": [
+                    "1971",
+                    "independence"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c9-bgs-geo",
+              "title": "Geography & Environment",
+              "titleBn": "ভূগোল ও পরিবেশ",
+              "topics": [
+                {
+                  "id": "c9-bgs-rivers",
+                  "title": "Rivers of Bangladesh",
+                  "titleBn": "বাংলাদেশের নদ-নদী",
+                  "objective": "Locate major rivers and explain their importance.",
+                  "keyTerms": [
+                    "river",
+                    "delta"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c9-ict",
+          "title": "ICT",
+          "titleBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "chapters": [
+            {
+              "id": "c9-ict-basics",
+              "title": "Computer & Internet",
+              "titleBn": "কম্পিউটার ও ইন্টারনেট",
+              "topics": [
+                {
+                  "id": "c9-ict-parts",
+                  "title": "Parts of a Computer",
+                  "titleBn": "কম্পিউটারের অংশ",
+                  "objective": "Name input, processing, output and storage devices.",
+                  "keyTerms": [
+                    "CPU",
+                    "input",
+                    "output"
+                  ]
+                },
+                {
+                  "id": "c9-ict-safety",
+                  "title": "Staying Safe Online",
+                  "titleBn": "অনলাইনে নিরাপত্তা",
+                  "objective": "Apply passwords, privacy and safe-browsing habits.",
+                  "keyTerms": [
+                    "password",
+                    "privacy"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c9-ict-prog",
+              "title": "Intro to Programming",
+              "titleBn": "প্রোগ্রামিংয়ের হাতেখড়ি",
+              "topics": [
+                {
+                  "id": "c9-ict-algo",
+                  "title": "Algorithms & Flowcharts",
+                  "titleBn": "অ্যালগরিদম ও ফ্লোচার্ট",
+                  "objective": "Write a step-by-step algorithm and draw its flowchart.",
+                  "keyTerms": [
+                    "algorithm",
+                    "flowchart"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classLevel": 10,
+      "subjects": [
+        {
+          "id": "c10-math",
+          "title": "Mathematics",
+          "titleBn": "গণিত",
+          "chapters": [
+            {
+              "id": "c10-math-number",
+              "title": "Numbers & Fractions",
+              "titleBn": "সংখ্যা ও ভগ্নাংশ",
+              "topics": [
+                {
+                  "id": "c10-math-factors",
+                  "title": "Factors, Multiples, LCM & HCF",
+                  "titleBn": "গুণনীয়ক, গুণিতক, ল.সা.গু ও গ.সা.গু",
+                  "objective": "Find factors and multiples; compute LCM and HCF of two numbers.",
+                  "keyTerms": [
+                    "factor",
+                    "multiple",
+                    "LCM",
+                    "HCF"
+                  ]
+                },
+                {
+                  "id": "c10-math-fractions",
+                  "title": "Fractions: Compare & Calculate",
+                  "titleBn": "ভগ্নাংশ: তুলনা ও হিসাব",
+                  "objective": "Compare, add and subtract fractions with unlike denominators.",
+                  "keyTerms": [
+                    "fraction",
+                    "denominator"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c10-math-algebra",
+              "title": "Algebra & Equations",
+              "titleBn": "বীজগণিত ও সমীকরণ",
+              "topics": [
+                {
+                  "id": "c10-math-algebraic",
+                  "title": "Algebraic Expressions",
+                  "titleBn": "বীজগণিতীয় রাশি",
+                  "objective": "Read, build and simplify algebraic expressions using variables.",
+                  "keyTerms": [
+                    "variable",
+                    "expression",
+                    "coefficient"
+                  ]
+                },
+                {
+                  "id": "c10-math-equations",
+                  "title": "Solving Simple Equations",
+                  "titleBn": "সরল সমীকরণের সমাধান",
+                  "objective": "Solve one-variable equations by balancing both sides, then verify.",
+                  "keyTerms": [
+                    "equation",
+                    "balance",
+                    "verify"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c10-math-geometry",
+              "title": "Geometry & Measurement",
+              "titleBn": "জ্যামিতি ও পরিমাপ",
+              "topics": [
+                {
+                  "id": "c10-math-angles",
+                  "title": "Lines, Angles & Triangles",
+                  "titleBn": "রেখা, কোণ ও ত্রিভুজ",
+                  "objective": "Identify angle types and angle sums in triangles.",
+                  "keyTerms": [
+                    "angle",
+                    "triangle"
+                  ]
+                },
+                {
+                  "id": "c10-math-area",
+                  "title": "Area & Perimeter",
+                  "titleBn": "ক্ষেত্রফল ও পরিসীমা",
+                  "objective": "Compute area and perimeter of rectangles, squares and triangles.",
+                  "keyTerms": [
+                    "area",
+                    "perimeter"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c10-science",
+          "title": "Science",
+          "titleBn": "বিজ্ঞান",
+          "chapters": [
+            {
+              "id": "c10-sci-living",
+              "title": "Living World",
+              "titleBn": "জীবজগৎ",
+              "topics": [
+                {
+                  "id": "c10-sci-plants",
+                  "title": "Nutrition in Plants",
+                  "titleBn": "উদ্ভিদে পুষ্টি",
+                  "objective": "Explain how green plants make food by photosynthesis.",
+                  "keyTerms": [
+                    "photosynthesis",
+                    "chlorophyll",
+                    "stomata"
+                  ]
+                },
+                {
+                  "id": "c10-sci-animals",
+                  "title": "Nutrition in Animals",
+                  "titleBn": "প্রাণীতে পুষ্টি",
+                  "objective": "Describe digestion stages from ingestion to absorption.",
+                  "keyTerms": [
+                    "digestion",
+                    "absorption"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c10-sci-matter",
+              "title": "Matter, Force & Energy",
+              "titleBn": "পদার্থ, বল ও শক্তি",
+              "topics": [
+                {
+                  "id": "c10-sci-force",
+                  "title": "Force & Motion",
+                  "titleBn": "বল ও গতি",
+                  "objective": "Relate force, speed and simple motion in daily life.",
+                  "keyTerms": [
+                    "force",
+                    "speed",
+                    "motion"
+                  ]
+                },
+                {
+                  "id": "c10-sci-light",
+                  "title": "Light: Reflection",
+                  "titleBn": "আলো: প্রতিফলন",
+                  "objective": "State and apply the laws of reflection with ray diagrams.",
+                  "keyTerms": [
+                    "reflection",
+                    "ray",
+                    "mirror"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c10-bangla",
+          "title": "Bangla",
+          "titleBn": "বাংলা",
+          "chapters": [
+            {
+              "id": "c10-bn-grammar",
+              "title": "Language & Grammar",
+              "titleBn": "ভাষা ও ব্যাকরণ",
+              "topics": [
+                {
+                  "id": "c10-bn-parts",
+                  "title": "Parts of Speech (পদ)",
+                  "titleBn": "পদ পরিচিতি",
+                  "objective": "Identify noun, pronoun, adjective, verb and adverb in sentences.",
+                  "keyTerms": [
+                    "পদ",
+                    "বিশেষ্য",
+                    "ক্রিয়া"
+                  ]
+                },
+                {
+                  "id": "c10-bn-sandhi",
+                  "title": "Sandhi (সন্ধি)",
+                  "titleBn": "সন্ধি",
+                  "objective": "Join and split common Bangla sandhi forms correctly.",
+                  "keyTerms": [
+                    "সন্ধি"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c10-bn-lit",
+              "title": "Literature",
+              "titleBn": "সাহিত্য",
+              "topics": [
+                {
+                  "id": "c10-bn-poem",
+                  "title": "Reading a Poem: Main Idea",
+                  "titleBn": "কবিতার মূলভাব",
+                  "objective": "Find the central idea and imagery of a poem.",
+                  "keyTerms": [
+                    "মূলভাব",
+                    "রূপক"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c10-english",
+          "title": "English",
+          "titleBn": "ইংরেজি",
+          "chapters": [
+            {
+              "id": "c10-en-grammar",
+              "title": "English Grammar",
+              "titleBn": "English Grammar",
+              "topics": [
+                {
+                  "id": "c10-en-tense",
+                  "title": "Present & Past Tense",
+                  "titleBn": "Present & Past Tense",
+                  "objective": "Use present and past tense forms correctly in context.",
+                  "keyTerms": [
+                    "tense",
+                    "verb"
+                  ]
+                },
+                {
+                  "id": "c10-en-speech",
+                  "title": "Parts of Speech",
+                  "titleBn": "Parts of Speech",
+                  "objective": "Identify nouns, verbs, adjectives and adverbs in sentences.",
+                  "keyTerms": [
+                    "noun",
+                    "verb",
+                    "adverb"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c10-en-reading",
+              "title": "Reading & Vocabulary",
+              "titleBn": "Reading & Vocabulary",
+              "topics": [
+                {
+                  "id": "c10-en-comp",
+                  "title": "Reading Comprehension",
+                  "titleBn": "Reading Comprehension",
+                  "objective": "Answer who/what/why questions from a short passage.",
+                  "keyTerms": [
+                    "comprehension",
+                    "passage"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c10-bgs",
+          "title": "Bangladesh & Global Studies",
+          "titleBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+          "chapters": [
+            {
+              "id": "c10-bgs-history",
+              "title": "History of Bangladesh",
+              "titleBn": "বাংলাদেশের ইতিহাস",
+              "topics": [
+                {
+                  "id": "c10-bgs-language",
+                  "title": "Language Movement 1952",
+                  "titleBn": "ভাষা আন্দোলন ১৯৫২",
+                  "objective": "Sequence the key events of the 1952 Language Movement.",
+                  "keyTerms": [
+                    "1952",
+                    "Ekushey"
+                  ]
+                },
+                {
+                  "id": "c10-bgs-liberation",
+                  "title": "Liberation War: Key Events",
+                  "titleBn": "মুক্তিযুদ্ধ: মূল ঘটনা",
+                  "objective": "Outline major events of the 1971 Liberation War.",
+                  "keyTerms": [
+                    "1971",
+                    "independence"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c10-bgs-geo",
+              "title": "Geography & Environment",
+              "titleBn": "ভূগোল ও পরিবেশ",
+              "topics": [
+                {
+                  "id": "c10-bgs-rivers",
+                  "title": "Rivers of Bangladesh",
+                  "titleBn": "বাংলাদেশের নদ-নদী",
+                  "objective": "Locate major rivers and explain their importance.",
+                  "keyTerms": [
+                    "river",
+                    "delta"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c10-ict",
+          "title": "ICT",
+          "titleBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "chapters": [
+            {
+              "id": "c10-ict-basics",
+              "title": "Computer & Internet",
+              "titleBn": "কম্পিউটার ও ইন্টারনেট",
+              "topics": [
+                {
+                  "id": "c10-ict-parts",
+                  "title": "Parts of a Computer",
+                  "titleBn": "কম্পিউটারের অংশ",
+                  "objective": "Name input, processing, output and storage devices.",
+                  "keyTerms": [
+                    "CPU",
+                    "input",
+                    "output"
+                  ]
+                },
+                {
+                  "id": "c10-ict-safety",
+                  "title": "Staying Safe Online",
+                  "titleBn": "অনলাইনে নিরাপত্তা",
+                  "objective": "Apply passwords, privacy and safe-browsing habits.",
+                  "keyTerms": [
+                    "password",
+                    "privacy"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c10-ict-prog",
+              "title": "Intro to Programming",
+              "titleBn": "প্রোগ্রামিংয়ের হাতেখড়ি",
+              "topics": [
+                {
+                  "id": "c10-ict-algo",
+                  "title": "Algorithms & Flowcharts",
+                  "titleBn": "অ্যালগরিদম ও ফ্লোচার্ট",
+                  "objective": "Write a step-by-step algorithm and draw its flowchart.",
+                  "keyTerms": [
+                    "algorithm",
+                    "flowchart"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "class6MathBook": {
+    "classLevel": 6,
+    "subject": "Mathematics",
+    "edition": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025",
+    "chapters": [
+      {
+        "id": "c6m-ch1",
+        "number": 1,
+        "title": "Natural Numbers and Fractions",
+        "titleBn": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+        "bookPage": 1,
+        "endBookPage": 44,
+        "objectives": [
+          "Form natural numbers through arithmetic.",
+          "Read or write natural numbers in domestic and international style.",
+          "Identify prime numbers, composite numbers and co-prime numbers.",
+          "Explain divisibility; check divisibility by 2, 3, 4, 5, 9.",
+          "Determine GCD and LCM of natural numbers, fractions, and decimal fractions.",
+          "Solve mathematical problems by simplifying fractions and decimal fractions."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch1-1",
+            "title": "1.1 Enumeration",
+            "bookPage": 1
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter One, book p. 1"
+      },
+      {
+        "id": "c6m-ch2",
+        "number": 2,
+        "title": "Ratios and Percentages",
+        "titleBn": "অনুপাত ও শতকরা",
+        "bookPage": 45,
+        "endBookPage": 68,
+        "objectives": [
+          "Explain what ratio is.",
+          "Solve the problems related to simple ratio.",
+          "Express percentage to fraction and fraction to percentage.",
+          "Express ratio to percentage and percentage to ratio.",
+          "Describe unitary method and the method of percentage accounting.",
+          "Solve arithmetic problems about time and work, time and food, time and distance with the unitary method."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch2-1",
+            "title": "2.1 Ratio",
+            "bookPage": 45
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter Two, book p. 45"
+      },
+      {
+        "id": "c6m-ch3",
+        "number": 3,
+        "title": "Integers",
+        "titleBn": "পূর্ণসংখ্যা",
+        "bookPage": 69,
+        "endBookPage": 87,
+        "objectives": [
+          "Explain the characteristics of integers.",
+          "Identify integers.",
+          "Show integers on a number line and compare small and large integers.",
+          "Add and subtract signed numbers and represent those on number lines."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch3-1",
+            "title": "3.1 Concept of Negative Integers",
+            "bookPage": 69
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter Three, book p. 69"
+      },
+      {
+        "id": "c6m-ch4",
+        "number": 4,
+        "title": "Algebraic Expressions",
+        "titleBn": "বীজগণিতীয় রাশি",
+        "bookPage": 88,
+        "endBookPage": 109,
+        "objectives": [
+          "Solve mathematical problems using algebraic symbol, variables, coefficient, index.",
+          "Identify the similar and dissimilar terms of algebraic expressions.",
+          "Describe algebraic expressions of one or more than one terms.",
+          "Do addition and subtraction of algebraic expressions."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch4-1",
+            "title": "4.1 Algebraic Symbols, Variables, Coefficients and Indices",
+            "bookPage": 88
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter Four, book p. 88"
+      },
+      {
+        "id": "c6m-ch5",
+        "number": 5,
+        "title": "Simple Equations",
+        "titleBn": "সরল সমীকরণ",
+        "bookPage": 110,
+        "endBookPage": 122,
+        "objectives": [
+          "Explain what an equation is.",
+          "Explain and solve simple equations.",
+          "Form and solve equations based on real life problems."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch5-1",
+            "title": "5.1 Equation",
+            "bookPage": 110
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter Five, book p. 110"
+      },
+      {
+        "id": "c6m-ch6",
+        "number": 6,
+        "title": "Basic Concepts of Geometry",
+        "titleBn": "জ্যামিতির মৌলিক ধারণা",
+        "bookPage": 123,
+        "endBookPage": 142,
+        "objectives": [
+          "Explain basic concepts of geometry such as space, plane, line, point etc.",
+          "Distinguish between straight lines, lengths and rays.",
+          "Explain the relationship between different types of angles.",
+          "Describe parallel straight lines and angles formed by two parallel lines and an intersection.",
+          "Explain different types of triangles (in terms of sides and angles).",
+          "Identify different types of quadrilaterals."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch6-1",
+            "title": "6.1 Space, surface, line and point",
+            "bookPage": 123
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter Six, book p. 123"
+      },
+      {
+        "id": "c6m-ch7",
+        "number": 7,
+        "title": "Practical Geometry",
+        "titleBn": "ব্যবহারিক জ্যামিতি",
+        "bookPage": 143,
+        "endBookPage": 157,
+        "objectives": [
+          "Measure a line segment.",
+          "Use information to draw line segments.",
+          "Draw figures of different measurement."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch7-1",
+            "title": "7.1 Line (tools: ruler, pencil-compass)",
+            "bookPage": 143
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter Seven, book p. 143"
+      },
+      {
+        "id": "c6m-ch8",
+        "number": 8,
+        "title": "Information and Data",
+        "titleBn": "তথ্য ও উপাত্ত",
+        "bookPage": 158,
+        "endBookPage": 171,
+        "objectives": [
+          "Explain information and data.",
+          "Determine the mean, median and mode of unarranged data without classification.",
+          "Draw a line diagram.",
+          "Describe the drawn line diagram."
+        ],
+        "subtopics": [
+          {
+            "id": "c6m-ch8-1",
+            "title": "8.1 Information",
+            "bookPage": 158
+          }
+        ],
+        "source": "NCTB Mathematics Class Six (English Version), Revised Edition Oct 2025, Chapter Eight, book p. 158"
+      }
+    ]
+  }
+}

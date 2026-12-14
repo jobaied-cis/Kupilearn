@@ -1,0 +1,7 @@
+---
+description: Responsible AI rules for anything student-facing
+globs: src/lib/rag/**,src/lib/agents/**,src/app/api/**
+---
+- Run checkStudentInput before and checkModelOutput after every LLM call (src/lib/responsible-ai/guardrails.ts).
+- Sensitive topics get SAFE_SUPPORT_RESPONSE, never a model answer.
+- Show the AI disclosure on generated answers; keep language kind and age-appropriate.

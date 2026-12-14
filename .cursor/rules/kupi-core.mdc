@@ -1,0 +1,11 @@
+---
+description: Core rules for all Kupi code
+alwaysApply: true
+---
+- Read AGENTS.md and docs/PRD.md before large changes. Next.js 16: check node_modules/next/dist/docs before using an API.
+- Never invent textbook content, chapters or page numbers. If material is missing, return a "not in the curriculum" state.
+- Server-only secrets: never import provider keys into client components; no NEXT_PUBLIC_ for keys.
+- Student data: pseudonymous ids only (`^[A-Za-z0-9_-]{3,64}$`); never store names, phones or addresses.
+- Validate every external input with Zod (TS) or Pydantic (Python).
+- Every feature needs tests (Vitest / unittest). Run `npm test` before finishing.
+- Register new capabilities in src/lib/platform/feature-registry.ts and FEATURES.md.

@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Separate packages / generated files:
+    "video/**",
+    ".venv/**",
+    "eval-results/**",
   ]),
 ]);
 

@@ -10,7 +10,7 @@ services:
       - neo4j-data:/data
 
   # RAG store for NCTB textbook chunks (local only, no third-party AI APIs).
-  # Apply scripts/rag/schema.sql after first start.
+  # Apply scripts/rag/schema.sql (or supabase/migrations/0001_kupi_core.sql) after first start.
   postgres:
     image: pgvector/pgvector:pg16
     ports:
@@ -22,6 +22,42 @@ services:
     volumes:
       - pgvector-data:/var/lib/postgresql/data
 
+  # Cache / KV for AI responses and rate limits (the app uses Upstash REST in serverless).
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  # NoSQL document store for raw scraped / uploaded learning resources (data-platform).
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  # Self-hosted workflow automation. Import automation/n8n/kupi-learning-session-workflow.json.
+  n8n:
+    image: n8nio/n8n:latest
+    ports:
+      - "5678:5678"
+    environment:
+      - KUPI_BASE_URL=${KUPI_BASE_URL:-http://host.docker.internal:3000}
+      - KUPI_WEBHOOK_SECRET=${KUPI_WEBHOOK_SECRET:-}
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false
+    volumes:
+      - n8n-data:/home/node/.n8n
+
+  # BI dashboards over the learning_records table (Postgres) and DuckDB exports.
+  metabase:
+    image: metabase/metabase:latest
+    ports:
+      - "3030:3000"
+    depends_on:
+      - postgres
+
 volumes:
   neo4j-data:
   pgvector-data:
+  mongo-data:
+  n8n-data:

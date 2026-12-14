@@ -1,0 +1,8 @@
+# Agent framework integrations (each module imports its framework lazily).
+langgraph>=0.4
+autogen-agentchat>=0.5
+autogen-ext[openai]>=0.5
+openai-agents>=0.1
+git+https://github.com/openai/swarm.git
+pydantic-ai>=0.4
+google-adk>=1.0

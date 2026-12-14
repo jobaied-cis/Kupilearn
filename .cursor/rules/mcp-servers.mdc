@@ -1,0 +1,9 @@
+---
+description: Rules for Kupi MCP servers
+globs: mcp-servers/**
+---
+- Register tools only via registerSecureTool (TS) or @secure_tool (Python): RBAC, rate limit, logging, {ok,data|error} envelope.
+- stdout is reserved for MCP frames on stdio — log to stderr only.
+- Write tools require role "teacher" unless they only touch the caller's own session.
+- Never return answer keys before a submission. Keep tool names snake_case verbs.
+- Add every new tool to mcp-servers/mcp-servers.test.ts or test_python_mcp_servers.py and to MCP_SERVERS in src/lib/platform/system-status.ts.

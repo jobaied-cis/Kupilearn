@@ -1,3 +1,43 @@
+# Kupi — AI teacher for the Bangladesh national curriculum
+
+Kupi teaches NCTB Classes 6–10 in Bengali and English with curriculum-grounded
+answers, a multi-agent classroom, games, revision and analytics.
+
+**Start here:** [`FEATURES.md`](FEATURES.md) maps every feature to its source files ·
+live documentation module at **`/docs`** (pitch, architecture, live system status,
+RAG playground) · learning analytics at **`/analytics`**.
+
+## AI platform at a glance
+
+| Area | Where |
+|---|---|
+| Multi-LLM gateway — Claude, ChatGPT, Gemini, Kimi, DeepSeek, Llama, Grok, Qwen, Vercel AI Gateway; task router with fallback | [`src/lib/ai/providers`](src/lib/ai/providers) |
+| Local / on-device LLMs — Ollama, LM Studio, vLLM, llama.cpp, Apple MLX, GPT4All, TGI, TensorRT-LLM | [`local-runtimes.ts`](src/lib/ai/providers/local-runtimes.ts), [`docker-compose.local-llm.yml`](docker-compose.local-llm.yml) |
+| Token optimization — Graphify, Caveman, semantic dedup, Anthropic/OpenAI/Gemini/DeepSeek caching, structured outputs | [`src/lib/ai/token-optimization`](src/lib/ai/token-optimization) |
+| RAG — naive + contextual RAG, semantic chunking, BM25 + vector hybrid search, knowledge graph + Graph RAG, rerank, pgvector | [`src/lib/rag`](src/lib/rag), [`supabase/migrations`](supabase/migrations) |
+| 5 MCP servers (TypeScript + Python, stdio + Streamable HTTP, auth/RBAC/rate limits) | [`mcp-servers/`](mcp-servers) |
+| Agents — in-app orchestrator, Hermes, LangGraph, AutoGen, OpenAI Agents SDK, Swarm, Pydantic-AI, Google ADK, OpenClaw | [`src/lib/agents`](src/lib/agents), [`ai-agents/`](ai-agents) |
+| Adaptation, evaluation & responsible AI — few-shot + Bengali prompts, LLM-as-judge, RAGAS-style metrics, guardrails | [`src/lib/adaptation`](src/lib/adaptation), [`src/lib/evaluation`](src/lib/evaluation), [`src/lib/responsible-ai`](src/lib/responsible-ai) |
+| Data lifecycle — acquisition, parsing, storage, insights, pipelines, visualization | [`data-platform/`](data-platform), [`src/lib/data`](src/lib/data) |
+| Workflow automation — n8n, Zapier, Airflow, Vercel Cron | [`automation/`](automation), [`/api/webhooks/automation`](src/app/api/webhooks/automation/route.ts) |
+| AI-DLC — AWS AI-DLC docs, Cursor rules + PRD, Cline Memory Bank, Claude Skills, AGENTS.md | [`aidlc-docs/`](aidlc-docs), [`.cursor/rules`](.cursor/rules), [`memory-bank/`](memory-bank), [`.claude/skills`](.claude/skills) |
+
+```bash
+npm install && npm run dev                 # app at http://localhost:3000 (/docs, /analytics, /dashboard)
+npm test                                   # Vitest (app, RAG, AI platform, MCP servers)
+python -m venv .venv && .venv/Scripts/pip install -r mcp-servers/requirements.txt langgraph
+npm run test:python                        # Python MCP servers, agents, data platform
+npm run mcp:smoke                          # all 5 MCP servers over stdio, one cross-server flow
+npm run eval                               # RAG regression evaluation
+```
+
+All AI features run without API keys (extractive answers, deterministic judge,
+local embeddings). Add keys from `.env.example` to enable live providers;
+`LLM_PROVIDER=gateway` routes the existing engines through the multi-LLM gateway
+(default remains Meta).
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -142,8 +182,9 @@ Live classroom: Dashboard → **AI Classroom** (`/dashboard/classroom`).
   `META_TEACHER_MODEL` (default `Llama-4-Maverick-17B-128E-Instruct-FP8`),
   classmate/director prompts to `META_CLASSMATE_MODEL` (default
   `Llama-4-Scout-17B-16E-Instruct-FP8`), with JSON validation, retries,
-  rate limiting and offline fallback. All Groq/Gemini/OpenAI/Azure/Google
-  integrations have been removed; speech is browser-native
+  rate limiting and offline fallback. Meta remains the default; other providers
+  (Claude, OpenAI, Gemini, DeepSeek, Kimi, Grok, Qwen, local runtimes) are opt-in via
+  `LLM_PROVIDER=gateway` (`src/lib/ai/providers`); speech is browser-native
   (`speechSynthesis` / `SpeechRecognition` where supported).
 - **Substitution note (verified 2026-10-29):** Meta's current hosted
   catalog (`api.meta.ai`) lists Muse models, not Llama 4. If your key is

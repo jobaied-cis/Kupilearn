@@ -1,0 +1,52 @@
+{
+  "mcpServers": {
+    "kupi-curriculum-mcp": {
+      "command": "npx",
+      "args": ["tsx", "mcp-servers/kupi-curriculum-mcp/src/index.ts"],
+      "env": { "KUPI_MCP_ROLE": "teacher" }
+    },
+    "kupi-learning-session-mcp": {
+      "command": "python",
+      "args": ["mcp-servers/kupi-learning-session-mcp/server.py"],
+      "env": { "KUPI_MCP_ROLE": "teacher" }
+    },
+    "kupi-assessment-mcp": {
+      "command": "python",
+      "args": ["mcp-servers/kupi-assessment-mcp/server.py"],
+      "env": { "KUPI_MCP_ROLE": "teacher" }
+    },
+    "kupi-student-progress-mcp": {
+      "command": "npx",
+      "args": ["tsx", "mcp-servers/kupi-student-progress-mcp/src/index.ts"],
+      "env": { "KUPI_MCP_ROLE": "teacher" }
+    },
+    "kupi-interactive-learning-mcp": {
+      "command": "npx",
+      "args": ["tsx", "mcp-servers/kupi-interactive-learning-mcp/src/index.ts"],
+      "env": { "KUPI_MCP_ROLE": "teacher" }
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": { "Authorization": "Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}" }
+    },
+    "supabase": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--read-only", "--project-ref=${SUPABASE_PROJECT_REF}"],
+      "env": { "SUPABASE_ACCESS_TOKEN": "${SUPABASE_ACCESS_TOKEN}" }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./data", "./docs", "./Book"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    },
+    "google-drive": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-gdrive"],
+      "env": { "GDRIVE_CREDENTIALS_PATH": "${GDRIVE_CREDENTIALS_PATH}" }
+    }
+  }
+}

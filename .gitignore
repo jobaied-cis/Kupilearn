@@ -44,3 +44,11 @@ next-env.d.ts
 /.venv/
 /data/rag/chunks.jsonl
 /data/rag/status.json
+
+# local MCP / data-platform state
+/.kupi-data/
+/data-platform/output/
+__pycache__/
+/test-results/
+/playwright-report/
+/eval-results/

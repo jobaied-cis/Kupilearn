@@ -1,0 +1,9 @@
+---
+description: Rules for RAG, LLM providers and token optimization
+globs: src/lib/rag/**,src/lib/ai/**,src/lib/evaluation/**
+---
+- Call LLMs only through src/lib/ai/providers (router + adapters); never call provider SDKs from features directly.
+- Keep prompts cache-friendly: stable system rules + sorted context first, volatile data last (token-optimization/prompt-caching.ts).
+- Use structured outputs (Zod → JSON schema) instead of "answer in JSON" instructions.
+- Retrieval changes must keep `npm run eval` above thresholds (context recall ≥ 0.85).
+- Bengali support: use adaptation/bengali-language.ts (glossary, expandQuery) rather than ad-hoc translations.

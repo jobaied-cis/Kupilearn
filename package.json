@@ -10,17 +10,39 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "seed:graph": "node scripts/seed-graph.mjs",
-    "init:revision-db": "node scripts/revision/init-neo4j.mjs"
+    "init:revision-db": "node scripts/revision/init-neo4j.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:python": "python -m unittest mcp-servers/test_python_mcp_servers.py ai-agents/tests/test_agents.py data-platform/tests/test_data_platform.py",
+    "test:e2e": "playwright test",
+    "mcp:curriculum": "tsx mcp-servers/kupi-curriculum-mcp/src/index.ts",
+    "mcp:progress": "tsx mcp-servers/kupi-student-progress-mcp/src/index.ts",
+    "mcp:interactive": "tsx mcp-servers/kupi-interactive-learning-mcp/src/index.ts",
+    "mcp:session": "python mcp-servers/kupi-learning-session-mcp/server.py",
+    "mcp:assessment": "python mcp-servers/kupi-assessment-mcp/server.py",
+    "mcp:smoke": "tsx scripts/mcp/smoke-test.ts",
+    "export:curriculum": "tsx scripts/data/export-curriculum.ts",
+    "eval": "tsx scripts/eval/run-evals.ts",
+    "llm:benchmark": "tsx scripts/local-llm/benchmark.ts",
+    "tunnel": "node scripts/tunnel/expose.mjs",
+    "docs:features": "tsx scripts/docs/generate-features-md.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@observablehq/plot": "^0.6.19",
+    "@supabase/supabase-js": "^2.120.0",
+    "chart.js": "^4.6.3",
+    "echarts": "^6.1.0",
     "katex": "^0.19.1",
     "neo4j-driver": "^6.2.0",
     "next": "16.4.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
+    "recharts": "^3.11.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "^22.20.5",
     "@types/react": "^19",
@@ -29,6 +51,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.3",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^5.0.5"
   }

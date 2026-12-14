@@ -1,0 +1,26 @@
+# Core (tests): pydantic. Everything else is optional and imported lazily.
+pydantic>=2
+playwright>=1.48          # web scraping
+pytesseract>=0.3.13       # OCR (needs the Tesseract binary with ben+eng data)
+Pillow>=10
+faster-whisper>=1.0       # speech-to-text (or openai-whisper)
+openpyxl>=3.1             # XLSX intake
+PyMuPDF>=1.24             # PDF parsing
+datasets>=3               # Hugging Face open datasets
+kaggle>=1.6
+duckdb>=1.1               # warehouse
+deltalake>=0.22           # lakehouse
+pyarrow>=17
+pymongo>=4.8              # NoSQL
+redis>=5                  # cache / KV
+psycopg[binary]>=3.2      # Postgres / pgvector
+neo4j>=5                  # graph DB
+scikit-learn>=1.5         # classical ML + clustering
+xgboost>=2
+lightgbm>=4
+torch>=2.4                # deep learning (DKT)
+statsmodels>=0.14         # forecasting
+prophet>=1.1
+pandas>=2
+dash>=2.18                # visualization
+plotly>=5
